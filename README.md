@@ -29,7 +29,7 @@ Full design basis, assumptions and non-goals: [docs/BatchBasis.md](docs/BatchBas
 ![Recovery vs final temperature](docs/yield.png)
 
 Recovery starts at 0% at 50 °C, climbs to 68.6% at 15°C.
-- Curve flattens: Final temperatures of 50->40°C give ~28 percentage points of recovery, whereas the last 5°C (20->15), produces ~5.4 points and requires chilled water to reach, thus the cooling window concludes at 15°C.
+- Curve flattens: Final temperatures of 50->40°C give ~29 percentage points of recovery, whereas the last 5°C (20->15), produces ~5.4 points and requires chilled water to reach, thus the cooling window concludes at 15°C.
 
 ## Data sources
 
