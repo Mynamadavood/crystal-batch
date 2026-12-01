@@ -1,4 +1,5 @@
-"""Energy calculation module for crystal batch processing, including water, stainless steel shell, jacket duty, crystallisation and paracetamol.  
+"""
+Energy calculation module for crystal batch processing, including water, stainless steel shell, jacket duty, crystallisation and paracetamol.  
 Verifications: Hand calculations in validation/04_energy_balance_hand.pdf (p.1-10) and System Boundaries and Assumptions in validation/06_energy_balance_writeup.pdf p.1-10.
 
 """
@@ -22,7 +23,8 @@ Cp_Shell = 0.500e3 #  J/(kg·K), Atlas Steels Grade 316/316L datasheet (rev. Jan
 #--- q_water(m_water,T_sat,T_final) ----------------------------------------------
 
 def q_water(m_water,T_sat,T_final):
-    """Calculates the heat energy (Q, in Joules) required to cool water from saturated temperature to final temperature.
+    """
+    Calculates the heat energy (Q, in Joules) required to cool water from saturated temperature to final temperature.
     Calculation uses enthalpy difference from NIST Chemistry WebBook, giving range from 288.15 K to 323.15 K (15 °C to 50 °C).  Interpolation is used for temperatures in between the NIST values.
 
     Parameters
@@ -51,7 +53,8 @@ def q_water(m_water,T_sat,T_final):
 
 
 def q_shell(m_shell,T_sat,T_final):
-    """Calculates the heat energy (Q, in Joules) required to cool the stainless steel shell from saturated temperature to final temperature.
+    """
+    Calculates the heat energy (Q, in Joules) required to cool the stainless steel shell from saturated temperature to final temperature.
 
     Parameters
     ----------
@@ -71,7 +74,8 @@ def q_shell(m_shell,T_sat,T_final):
     return Q_Shell
 
 def q_pa(m_pa_kg,T_sat,T_final):
-    """Calculates the heat energy (Q, in Joules) required to cool solid Form I paracetamol from saturated temperature to final temperature
+    """
+    Calculates the heat energy (Q, in Joules) required to cool solid Form I paracetamol from saturated temperature to final temperature
     
     Parameters
     ----------
@@ -94,7 +98,8 @@ def q_pa(m_pa_kg,T_sat,T_final):
     return Q_PA # J
 
 def q_ml_correction(m_water, T_sat, T_final):
-    """Calculates the extra heat energy (Q, in Joules) in the mother liquor (n_ML * Cp* *(T_sat-T_final)), where Cp* = R*B is Fujiwara's fitted Cp* (225.485 J/mol.K), 
+    """
+    Calculates the extra heat energy (Q, in Joules) in the mother liquor (n_ML * Cp* *(T_sat-T_final)), where Cp* = R*B is Fujiwara's fitted Cp* (225.485 J/mol.K), 
     ultimately corrects q_pa which uses solid cp for all paracetamol (06, Path Consistency) through Kirchhoff and Hess's law.
     Warns when T_final < 293.15 K
     Parameters
@@ -118,7 +123,8 @@ def q_ml_correction(m_water, T_sat, T_final):
     return Q_ML
 
 def q_cryst(m_water, T_sat, T_final):
-    """Crystallisation heat energy (Q, in Joules) released by the crystallisation of paracetamol from saturated temperature cooled to final temperature, 
+    """
+    Crystallisation heat energy (Q, in Joules) released by the crystallisation of paracetamol from saturated temperature cooled to final temperature, 
     ΔH is taken at T_sat because it pairs with the  solid Cp in q_pa (Route A 06. p6). Seed is excluded from product (added, not produced).
     Warns via product module when T_final < 293.15 K
     
@@ -138,7 +144,8 @@ def q_cryst(m_water, T_sat, T_final):
     return Q_Cryst
 
 def q_jacket(m_water, m_pa_kg, m_shell, T_sat, T_final):
-    """Calculates the total heat energy (Q, in Joules) that must be removed by the jacket to cool the batch from saturated temperature 
+    """
+    Calculates the total heat energy (Q, in Joules) that must be removed by the jacket to cool the batch from saturated temperature 
     to final temperature, by summing the heat energy of water, stainless steel shell, paracetamol, mother liquor correction, and crystallisation.
     Route A (06 Path Consistency):  ΔH at T_sat paired with solid Cp + ML correction.
     Warns when T_final < 293.15 K (20 °C) due to q_ml_correction and q_cryst.

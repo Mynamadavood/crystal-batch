@@ -1,4 +1,5 @@
-"""Tests for crystal_batch.solubility against the hand calculations.
+"""
+Tests for crystal_batch.solubility against the hand calculations.
 
 Reference answers: validation/03_mass_balance_hand.pdf (p.2) and
 validation/05_checks_hand.pdf. Fill each `None` with the hand-calc value;

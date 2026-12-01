@@ -1,4 +1,5 @@
-"""Tests for crystal_batch.balance against the hand calculations.
+"""
+Tests for crystal_batch.balance against the hand calculations.
 
 Reference answers: validation/03_mass_balance_hand.pdf (p.1-2); 293.15 K cases from validation/05_checks_hand.pdf p.1.
 Seed is excluded from product (added, not produced) - 03 p.2.

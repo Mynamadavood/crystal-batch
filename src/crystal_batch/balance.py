@@ -1,11 +1,13 @@
-"""Balance calculations for paracetamol crystallization. 
+"""
+Balance calculations for paracetamol crystallization. 
 Verified against hand calculations in validation/03_mass_balance_hand.pdf (p.1-2). 
 Note: seed mass is excluded from product (added, not produced) - 03 p.2."""
 
 from .solubility import mole_fraction, g_per_kg
 
 def dissolved(m_water, T_sat):
-    """Calculates the charge amount of paracetamol dissolved at saturated temperature by multiplying 
+    """
+    Calculates the charge amount of paracetamol dissolved at saturated temperature by multiplying 
     the solubility in g PA / kg H2O by the mass of water in kg and converting to kg PA.
     
     Parameters
@@ -24,7 +26,8 @@ def dissolved(m_water, T_sat):
     return CHARGE_kg_PA
 
 def mother_liquor(m_water, T_final):
-    """Calculates the remaining amount of paracetamol dissolved in the mother liquor at the final temperature 
+    """
+    Calculates the remaining amount of paracetamol dissolved in the mother liquor at the final temperature 
     by multiplying the solubility in g PA / kg H2O by the mass of water in kg and converting to kg PA.
 
     Parameters
@@ -43,7 +46,8 @@ def mother_liquor(m_water, T_final):
     return ML_kg_pa
 
 def product(m_water,T_sat,T_final):
-    """Calculates the Paracetamol product (yield) per batch by subtracting the mass of charge (dissolved at saturated temperature) 
+    """
+    Calculates the Paracetamol product (yield) per batch by subtracting the mass of charge (dissolved at saturated temperature) 
     by the mass of mother liquor (dissolved at final temperature).
        
     Parameters
@@ -65,7 +69,8 @@ def product(m_water,T_sat,T_final):
     return P
 
 def recovery(m_water,T_sat,T_final):
-    """Calculates the recovery of paracetamol product (yield) per batch as a fraction, by dividing the mass of product (yield) 
+    """
+    Calculates the recovery of paracetamol product (yield) per batch as a fraction, by dividing the mass of product (yield) 
     by the mass of charge (dissolved at saturated temperature).
 
     Parameters

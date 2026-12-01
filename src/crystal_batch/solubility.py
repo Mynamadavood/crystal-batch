@@ -1,4 +1,5 @@
-"""Sources: Fujiwara et al. (2002), Cryst. Growth Des. 2(5), 363–370, doi:10.1021/cg0200098
+"""
+Sources: Fujiwara et al. (2002), Cryst. Growth Des. 2(5), 363–370, doi:10.1021/cg0200098
 Validations: validation/03_mass_balance_hand.pdf and validation/05_checks_hand.pdf"""
 
 import warnings 
@@ -15,7 +16,8 @@ M_H2O = 18.015 #Molar mass of water in g/mol; source: NIST Chemistry WebBook, SR
 R = 8.314 #Universal gas constant in J/(mol*K)
 
 def mole_fraction(T_K):
-    """Calculates the mole fraction of Paracetamol in water in mol PA / mol solution, within a given temperature, T_K (in Kelvin), 
+    """
+    Calculates the mole fraction of Paracetamol in water in mol PA / mol solution, within a given temperature, T_K (in Kelvin), 
     using the solubility equation from Fujiwara et al. (2002).
 
     Parameters
@@ -36,7 +38,8 @@ def mole_fraction(T_K):
     return X_PA   
 
 def g_per_kg(X_PA):
-    """Calculates the solubility of Paracetamol in water in g PA / kg H2O, using the calculated mole fraction at given temperature,
+    """
+    Calculates the solubility of Paracetamol in water in g PA / kg H2O, using the calculated mole fraction at given temperature,
     using the equation : g PA /kg H2O = 1000*X_PA*M_PA/[(1-X_PA)*M_H2O]
 
     Parameters
@@ -52,7 +55,8 @@ def g_per_kg(X_PA):
     return gPA_per_kgH2O
 
 def delta_H(T_K):
-    """Calculates the apparent enthalpy of solution (dissolution) by applying van 't Hoff to Fujiwara's correlation using the equation:
+    """
+    Calculates the apparent enthalpy of solution (dissolution) by applying van 't Hoff to Fujiwara's correlation using the equation:
     ΔH = R*(-A+BT), with ΔH being positive, indicating that the dissolution of paracetamol in water is an endothermic process and 
     crystalisation is -ΔH, which is exothermic.
 

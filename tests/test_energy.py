@@ -1,4 +1,5 @@
-"""Tests for crystal_batch.energy against the hand calculations.
+"""
+Tests for crystal_batch.energy against the hand calculations.
 
 Reference answers: validation/04_energy_balance_hand.pdf (p.1-10); validation/06_energy_balance_writeup.pdf p.1-10.
 Tests are for 350 kg water, wetted stainless steel shell (316L), and 50 °C saturated solution cooled to 15 °C. 
