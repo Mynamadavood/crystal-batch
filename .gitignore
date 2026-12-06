@@ -3,6 +3,7 @@
 
 # Published papers: copyrighted, so not redistributed. Citations live in sources/README.md
 sources/*.pdf
+sources/*.zip
 
 # Python
 __pycache__/
