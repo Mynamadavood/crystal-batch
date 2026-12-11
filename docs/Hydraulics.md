@@ -2,7 +2,7 @@
 
 ### 1a.  Contents of the vessel at end of batch (15 ℃ )
 
-**Notion Key**
+**Notation Key**
 
 $u\ =\ velocity\ (m/s)$  
 $V\ =\ volume\ ({m}^{3})$  
@@ -41,7 +41,7 @@ $\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \
 **Solid Volume:**  
 $\ \ \ {V}_{S\ }\ =\ Solid\ Volume\ (L)$  
 $\ \ \ {V}_{P}=Product\ Volume\ (L){\ }$  
-$\ \ {\rho }_{C}=1282\ (\ kg/{m}^{3})\ at\ 16.3\ ℃->\ Closest\ measured\ point\ to\ 15{\ }$℃ (Espaeu et al.(2005)).
+$\ \ {\rho }_{C}=1282\ (\ kg/{m}^{3})\ at\ 16.3\ ℃->\ Closest\ measured\ point\ to\ 15{\ }$℃ (Espeau et al.(2005)).
 
 $\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ {V}_{s}=\ {V}_{p}$  
 $\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ {V}_{s}=\ \frac{8.762}{{\rho }_{C}}=\frac{8.762}{1282}=0.006835\ {m}^{3}->6.83\ L$
@@ -126,11 +126,11 @@ Estimate Diameter, D \= 16 mm
 
 *The ¾ “ pipe was determined the optimal choice for the pipe line over the counterpart, ½” due to the nature of attrition. Attrition is a real concern  with the primary source being a pump as the impeller contact determines the amount of attrition in the crystals (Mullin , p.196).  This links to pressure drop in which the ¾” pipe needs ΔP of 32.8 kPa whereas the ½” design stands at more than double ΔP at 70.7 kPa.*
 
-*Less pressure means that if  pumped, the pump isn’t required to do as much work, enabling a gentlier, smaller impeller to be used at the pump and thus the concern of attrition is addressed. As well if pressure-transferred (as recommended), lower overpressure is needed and as well the in-line impact energy is  3.1x lower than the ½” option, lowering the risk of attrition.*
+*Less pressure means that if  pumped, the pump isn’t required to do as much work, enabling a gentler, smaller impeller to be used at the pump and thus the concern of attrition is addressed. As well if pressure-transferred (as recommended), lower overpressure is needed and as well the in-line impact energy is  3.1x lower than the ½” option, lowering the risk of attrition.*
 
 *Regardless,  deposition still passes with ¾” option, passing with a 1.9x margin, meaning suspension isn’t given up whilst attempting to address attrition risk.*
 
-*However if based on cost alone, the ½” would be optimal for a N2 pressure transfer (Sinnot p.219)*
+*However if based on cost alone, the ½” would be optimal for a N2 pressure transfer (Sinnott p.219)*
 
 # 3\.  ΔP and head, ¾” 
 
@@ -230,7 +230,7 @@ $∴\ Power\ =\ 13.13\ W$
 
 ### 3e. Shaft Power
 
-η (pump efficiency) \- derived from Sinnots ((2005),p.207), Well below both ranges of recorded data ($25{m}^{3}/h\ curve\ ≈\ 65-68%,\ low\ heads){\ }$and thus;
+η (pump efficiency) \- derived from Sinnott (2005), Fig. 5.9, p.207, Well below both ranges of recorded data ($25{m}^{3}/h\ curve\ ≈\ 65-68%,\ low\ heads){\ }$and thus;
 
 For η; assuming efficiency \= 30% within 20-50% range:
 
@@ -238,13 +238,12 @@ $Shaft\ power\ =\ \frac{Hydraulic\ power}{η}\ =\ \frac{13.1328}{0.3}=44\ W$
 
 ∴ Within range of 26-66 W for η \= 20-50%
 
-# 
 
 # 4\. Deposition 
 
 ### 4a. Durand Velocity
 
-Durand Velocity  (Durand & Condolios 1952, in Miedmea §6.27.3)
+Durand Velocity  (Durand & Condolios 1952, in Miedema §6.27.3)
 
 ${V}_{D}={F}_{L}\sqrt{2g*{R}_{Sd}*D}$  
 ${F}_{L}=1.55$ Envelope max (curve maximum, $d\ ≈0.5\ mm,\ {C}_{v}\ \ 15-20%\ ;\ actual\ d=0.77mm$⟶  x1.171 pipe-size correction (${D}^{-0.1})\ ⟶\ 1.815$
@@ -321,7 +320,6 @@ Seed midpoint: $297.5µm\ (Fujiwara\ 2002,\ run\ 2)\ →\ {d}_{p}\ ≈\ 773\ µm
 3. In-line impact energy 3.1× lower, (2.06/1.16)², a minor effect, since t\_line \= 10/1.16 ≈ 8.6 s vs 6 h under the agitator (\~2,500×)  
 4. Agglomerates are the most friable (Mullin p.470); controlled cooling keeps them rare
 
-# 
 
 # 7\. Transfer Method
 
@@ -383,22 +381,42 @@ Smoother BPE tube lowers ΔP (conservative), but tube ID and diaphragm-valve K m
 
 In consideration of the transfer line and the choice of pipe, attrition determined the pipe size as well as the holistic approach to the system’s hydraulics. Whilst the ½” was an equally valid pipe choice, and had significant strength in economic cost, the notable ΔP difference(32.75 v 70.7 kPa) between ¾” and ½” signalled the concern of crystal health in the pipe. 
 
-Both pipes cleared the deposition check and therefore both options stand viable, however with the glaring ΔP, overpressure would have to be much larger in the ½” system (whether pressure transferred or pumped) and that would only rollover onto the crystals. Taking onboard higher attrition for a more economical choice overall is an arbitrary loss considering attrition impacts the end product.    
-For the ¾” design, concerning the ΔP, it is worth noting the ΔP is the dominant term and thus the layout has to consider how a change in height (z) can influence the pressure by a calculated 30% per metre.  
+Both pipes cleared the deposition check and therefore both options stand viable, however with the glaring ΔP, overpressure would have to be much larger in the ½” system (whether pressure transferred or pumped) and is passed on to the crystals as attrition.  Taking onboard higher attrition for a more economical choice overall is a false economy considering attrition impacts the end product.    
+For the ¾” design, concerning the ΔP, it is worth noting the static (elevation) term is the dominant term and thus the layout has to consider how a change in height (z) can influence the pressure by a calculated 30% per metre.  
 
 ### 9b.  How Robust is it?
 
-Vessel pressure rating when evaluated with significantly differing design margins, boasted a great margin. The pressure of the vessel weighed in at 0.5 barg at 1.5x design margin, making up for \~8% of the 6.2 barg for a realistic jacketed vessel (De Dietrich 2023, CTJ series, p.3 ; representative, glass-lined). When the design margin was increased to 3x, this jumped to 16%. What fortified the system is the total pressure drop, holding at 3x design margin similarly to 1.5x. 1.5x was chosen as the design margin however it was insensitive to the margin chosen overall. 
+Vessel pressure rating when evaluated with significantly differing design margins, boasted a great margin. The required overpressure at 1.5x design margin was 0.5 barg, making up for \~8% of the 6.2 barg for a realistic jacketed vessel (De Dietrich 2023, CTJ series, p.3 ; representative, glass-lined). When the design margin was increased to 3x, this jumped to 16%.1.5x was chosen as the design margin however it was insensitive to the margin chosen overall. 
 
-Friction from solids due to being 0.7% of the pressure friction term, was to be considered negligible as in the grand scheme it made up for 0.2% of total pressure drop in the system would have little effect on the head calculations.
+Friction from solids due to being 0.7% of the friction term, was to be considered negligible as in the grand scheme it made up for 0.2% of total pressure drop in the system would have little effect on the head calculations.
 
-Deposition 
+Deposition however holds the tightest margin of 1.9x, with a ${V}_{D}$ of 0.62 m/s, the ¾” pipe runs at 1.16 m/s, sitting within Sinnott’s range of 1-3 m/s (p.218). It is also critical to note that the deposition is weakest during the heel (§8c), further making this margin tight. 
+
+Regarding transfer-time limit, crystal deposition starts if transfer time takes longer than 28 minutes (900 seconds x 1.16/0.62). The 15 minute transfer time determined gives this limit about 2x headroom to prevent this.
 
 ### 9c. Limitations
 
-### 9d.  What to do next
+Whilst the drafting of the transfer system attempts to be as accurate as possible, the design is constrained to knowledge available and equipment. One such shortcoming is correlations used such as Durand’s F\_L, the Budryck/Zanke settling equation and Wasp model are all calculations which are calibrated on sand or gravel in water. Such solids in water have a density ratio s ≈  2.65, whereas paracetamol holds a much lower 1.28. With such a difference in density, results should be read as an order-of-magnitude.
+
+As well, the layout of the system is assumed, variables such as L, Δz and ΣK are placeholders (A3); since static is 60% of ΔP, Δz matters the most . Moreover crystal size is also an estimate, utilising the ΔL law based on a monosized seed  (no nucleation or agglomeration). A real crystal size distribution is broader and whilst V\_D is insensitive to d, attrition isn’t. Moreover, whilst the 3.1x KE ratio provides insightful information regarding attrition, it is more of a relative indicator of attrition and true breakage depends on threshold and requires crystal-specific data. 
+
+As well, a steady state only perspective of the design overlooks modelling the start-up, shutdown, vessel heel and flow interruptions, in which is where deposition risk is highest.
+
+Lastly, sizing basis is the Sch 40S pipe and not a BPE tube which pharmaceutical plants typically use and thus real inner diameter and diaphragm-valve K values differ (A9,A10)
+
+### 9d.  What to do next (on a real plant)
+
+In future, practical steps to be taken to improve the validity of the transfer line is to firstly measure the real crystal size distribution and settling velocity. Having lab results via a sieve or laser diffraction on actual product, can replace the ΔL and Budryck estimates with proven lab data providing more confidence on how the transfer line truly works.
+
+Moreover, determining the real layout would be the next step, as by obtaining an isometric L, Δz and fittings, ΔP can be recalculated. In addition sizing a BPE tube would be advantageous; confirming the inner diameter and diaphragm-valve K, and confirming the velocity and deposition margin. 
+
+On a real plant, testing transfer first at a small scale would also be done to check for fines generation as well monitor heel behaviour. 
+
+Finally, coding it up in Python (hydraulics.py ) to reproduce results and conduct a quick sensitivity sweep (Δz, transfer time, pipe size). \[Build 5\]
 
 ### 9e.  Concluding statement
+
+Despite both the ½” and ¾”  pipe selections being valid for the transfer system, the bigger pipe was chosen despite cost favouring the ½” as this project prioritises product quality was maintained to the highest degree possible to protect crystal size, which drives filtration and product quality. And thus to achieve this attrition was the determining factor which pushed for the larger pipe, as deposition and pressure were checked and satisfied with margin. The achilles heel of this design is the transfer time and heel with tight margins, not the steady-state design.
 
 ## Assumptions
 
@@ -406,7 +424,7 @@ The following assumptions utilised in the slurry transfer line
 
 | \# Notation | Assumption | Effect |
 | :---- | :---- | :---- |
-| A1 | Heterogeneous flow, single-phase Δ P |  Wasp ratio 0.007 means stratifie (well-below 1), solids travel in lower part of pipe but solids contribute \~0.7% to Δ P\_f (Durand,  Miedema § 6.16) |
+| A1 | Heterogeneous flow, single-phase Δ P |  Wasp ratio 0.007 means stratified (well-below 1), solids travel in lower part of pipe but solids contribute \~0.7% to Δ P\_f (Durand,  Miedema § 6.16) |
 | A2 | Carrier Fluid \= Water at 15°C  | \~1 wt% dissolved PA; small effect on density; lower (s-1) value makes V\_D conservative |
 | A3 | L \= 10 m, Δz \= \+ 2m, Σ K \= 5.0  | Layout assumed, Δz (static term) dominates for ¾" (±1 m ≈ ±30% ΔP); recheck at layout  |
 | A4 | Retired \- f now calculated for ¾ “  | Friction factor  calculated directly for ¾” (Colebrook equation, 0.0298) |
@@ -414,8 +432,21 @@ The following assumptions utilised in the slurry transfer line
 | A6 | ΔL law, no nucleation  | Holds inside the MSZW (Fujiwara run 2,pp.368-369); V\_D is insensitive to d regardless |
 | A7 | Durand F\_L 1.55 envelope max  | Envelope max; pipe-size correction gives 1.815 and a 1.9x margin ; low c\_v offsets |
 | A8 | t\_transfer \= 15 min  | Balanced duration, quick enough to prevent settling, long enough for moderate velocity (sets Q). |
-| A9 | ε \= commercial steel 0.046 mm  | Commerical steel rougher than stainless or BPE so pressure drop is conservative |
+| A9 | ε \= commercial steel 0.046 mm  | Commercial steel rougher than stainless or BPE so pressure drop is conservative |
 | A10 | Gate valves as stand-in for diaphragm valves  | Diaphragm valves have higher K so ΔP\_K rises within the A12 margin |
-| A11 | Filter cake resistance excluded  | Fill then filter; line discharges to open received (filter fits 95 gal, De Dietrich p.10) |
+| A11 | Filter cake resistance excluded  | Fill then filter; line discharges to open receiver (filter fits 95 gal, De Dietrich p.10) |
 | A12 | Design margin 1.5x on ΔP  | Engineering judgement, conclusion held at 3x (16% of 6.2 barg rating) |
+
+## Sources
+
+* Sinnott (2005), *Chemical Engineering Design*, 4th ed.  
+* ASME B36.19M (2004)  
+* Mullin (2001), *Crystallization*, 4th ed.  
+* Fujiwara et al. (2002), *Crystal Growth & Design*  
+* Espeau et al. (2005)  
+* Miedema (2016), *Slurry Transport*, TU Delft Open  
+* De Dietrich (2023), brochure  
+* NIST Chemistry WebBook  
+* Colebrook (1939), Haaland (1983)  
+* Atlas 316/316L datasheet
 
