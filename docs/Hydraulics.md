@@ -1,6 +1,6 @@
 # 1\.  Basis of Transfer
 
-### 1a.  Contents of the vessel at end of batch (15 ℃ )
+### 1a.  Contents of the vessel at end of batch (15 ℃ ) (07 p.1)
 
 **Notation Key**
 
@@ -22,7 +22,7 @@ End of batch, cooled to final T →  15 ℃
 Note: Seed is included (excluded from yield therefore product \+ 0.5 kg) and a part of solids physically in the pipe   I.e in the transfer line.)  
  
 
-### 1b. Volumes
+### 1b. Volumes (07 p.1–2)
 
 **Liquid Volume:**  
 **${V}_{L\ }=\ Liquid\ Volume\ (L)$**  
@@ -52,7 +52,7 @@ ${V}_{T\ }={V}_{s}+{V}_{L}{\ }$
 ${V}_{T\ }=6.83\ +\ 354.093{\ }$  
 $∴\ \ \ {V}_{T\ }=\ 360.928\ L$
 
-### 1c. Concentration 
+### 1c. Concentration (07 p.3)
 
 **Mass Path:**
 
@@ -63,7 +63,7 @@ $∴\ \ \ {V}_{T\ }=\ 360.928\ L$
  **${𝝋}_{s}=\frac{{V}_{s}}{{V}_{T}}=\frac{6.835}{360.93}*100\ =\ 1.89\ vol%{\ }$**  
 **∴ ${𝝋}_{s}=\ 1.89\ vol%{\ }$**
 
-### 1d. Slurry Density 
+### 1d. Slurry Density (07 p.3–4)
 
 Mass \- Weighted mixing path: 
 
@@ -77,7 +77,7 @@ ${∴\ \rho }_{slurry\ }=1004.46\ kg/{m}^{3}$
 
  **${\rho }_{slurry\ }=\ \frac{{M}_{T}}{{V}_{T}}=\frac{362.536}{0.36093}=1004.46\ kg/{m}^{3}$** 
 
-### 1e. Transfer Time
+### 1e. Transfer Time (07 p.4)
 
 Transfer time \= 15 minutes (Selected and based on Assumption A8)
 
@@ -90,13 +90,13 @@ $∴\ Q\ =\ 0.000401\ {m}^{3}/s\ ->\ 24.1\ L/min{\ }$
 
 # 2\. Pipe Selection
 
-### 2a. Material
+### 2a. Material (07 p.5)
 
 **Material chosen: 316 L,**  Stainless steel chosen for pilot vessel ;(Atlas 316/316 L datasheet). Pharmaceutical standard for corrosion resistance and cleanliness with API in vessel
 
 **Type:** Sized to Schedule 40S stainless pipe (ASME B36) dimensions. Sch 40S used as sizing basis; product-contact lines in practice use ASME BPE tube (see ΔP )
 
-### 2b. Sizing Basis \- Estimate Diameter 
+### 2b. Sizing Basis \- Estimate Diameter (07 p.5–6)
 
 Chosen velocity: $u\ =2\ m/s$  
 ∴ $u=2\ m/s$, chosen as mid-range of Sinnott's range for liquids pumped (1-3 m/s). (2m/s was used as an estimate as revealed later the final ¾” runs at 1.16m/s)
@@ -110,7 +110,7 @@ $D\ =\ \sqrt{\frac{4*(4.01*1{0}^{-4})}{2\pi }}=16mm$
 
 Estimate Diameter, D \= 16 mm 
 
-### 2c. Sch ½” vs 3/4 “
+### 2c. Sch ½” vs 3/4 “ (07 p.6–7, 11–17)
 
 |  | ½ “ Sch 40S | ¾”  Sch 40S |
 | :---- | :---- | :---- |
@@ -120,7 +120,7 @@ Estimate Diameter, D \= 16 mm
 | **$Rase\ guide\ (m/s)$** | 1.35 | 1.66 |
 | **$Within\ 1-3\ m/s\ (Sinnott\ p.218)$** | **✓**  | **✓**  |
 
-### 2d. Selected Pipe : ¾” Sch 40S 
+### 2d. Selected Pipe : ¾” Sch 40S (07 p.23–24, 38)
 
 **Justification**:
 
@@ -134,7 +134,7 @@ Estimate Diameter, D \= 16 mm
 
 # 3\.  ΔP and head, ¾” 
 
-### 3a. Pressure path, $\Delta {P}_{total}{\ }$
+### 3a. Pressure path, $\Delta {P}_{total}{\ }$ (07 p.25–28)
 
 $\Delta {P}_{Total}\ =\ f(\frac{L}{D})*\frac{1}{2}\rho {u}^{2\ }+\sum\limits_{}^{}K*\frac{1}{2}\rho {u}^{2\ }+\rho g\Delta z$
 
@@ -193,7 +193,7 @@ $\Delta {P}_{Total}\ =\ 9.647\ +\ 3.393\ +\ 19.7075\ =\ 32.75\ kPa$
 
 $∴\ \Delta {P}_{Total}\ =\ 32.75\ kPa$
 
-### 3b. Pressure Share Table
+### 3b. Pressure Share Table (07 p.29)
 
 | Term | kPa | Share |
 | :---- | :---- | :---- |
@@ -204,7 +204,7 @@ $∴\ \Delta {P}_{Total}\ =\ 32.75\ kPa$
 
 *Static dominates (60%); Δz ±1 m changes ΔP by ±30% (22.9–42.6 kPa). Recheck at layout (A3)."* 
 
-### 3c. Pump Head
+### 3c. Pump Head (07 p.29)
 
 $H\ =\ \frac{\Delta {P}_{Total}}{\rho g}$  
 Where: 
@@ -217,7 +217,7 @@ $H\ =\ \frac{32750}{9.81\ *\ 1004.46}=\ 3.324\ m$
 
 $∴\ H\ =\ 3.3\ m$
 
-### 3d. Hydraulic Power
+### 3d. Hydraulic Power (07 p.29)
 
 $Power\ =\ Q\ *\ \Delta P$  
 Where:  
@@ -228,7 +228,7 @@ $∴\ Power\ =\ 13.13\ W$
 
 - Lower power at 13 W, if pumped; a small pump will easily cover it (Pump power applies only if pumped; N2 pressure transfer recommended (A7))
 
-### 3e. Shaft Power
+### 3e. Shaft Power (07 p.30)
 
 η (pump efficiency) \- derived from Sinnott (2005), Fig. 5.9, p.207, Well below both ranges of recorded data ($25{m}^{3}/h\ curve\ ≈\ 65-68%,\ low\ heads){\ }$and thus;
 
@@ -241,7 +241,7 @@ $Shaft\ power\ =\ \frac{Hydraulic\ power}{η}\ =\ \frac{13.1328}{0.3}=44\ W$
 
 # 4\. Deposition 
 
-### 4a. Durand Velocity
+### 4a. Durand Velocity (07 p.21–22, 36)
 
 Durand Velocity  (Durand & Condolios 1952, in Miedema §6.27.3)
 
@@ -257,7 +257,7 @@ $\frac{u}{{V}_{D}}=1.16/0.62\ =\ 1.9$x.
 
 # 5\. Flow Regime
 
-### 5a. Settling Velocity
+### 5a. Settling Velocity (07 p.31–32)
 
 Particle Settling Velocity, ${V}_{t}{\ }$\- (Ruby & Zanke 1977, in Miedema §4.4) : 
 
@@ -265,14 +265,14 @@ ${V}_{t}=\frac{10ν\ }{d}*[\sqrt{(1+\frac{{R}_{sd}*g*{d}^{3}}{100{ν\ }^{2}})}-1
 
 *Design uses* ${V}_{t}$ \= 0.034, Zanke’s uses actual $ν$ at 15℃ and higher ${V}_{t}$ is a more conservative value (excess friction).
 
-### 5b. Friction Velocity
+### 5b. Friction Velocity (07 p.32)
 
 Friction Velocity, u\* :   
 $u*\ =\ u\sqrt{f/8}\ =\ 0.071m/s{\ }$
 
 $\frac{{V}_{t}}{u*}=\frac{0.0339}{0.071}=0.48{\ }$\- Settling is about half the turbulent mixing velocity, pointing to a stratified flow.
 
-### 5c. Wasp Ratio
+### 5c. Wasp Ratio (07 p.33)
 
 Wasp Ratio: 
 
@@ -283,7 +283,7 @@ With:
 
 $\frac{{C}_{top}}{{C}_{centre}}=\ 0.007$  ∴ Well below 1, so the flow is heterogeneous; crystals are carried in the lower part of the pipe. Above ${V}_{D}{\ }$, moving ; not depositing 
 
-###  5d. Excess Friction
+###  5d. Excess Friction (07 p.34–35)
 
 Excess Friction from solids; (Durand & Condolios 1952, cited in Miedema §6.16):
 
@@ -300,7 +300,7 @@ So, ΔP\_solids \= Du × ΔP\_f \= 0.007 × 9.65 kPa ≈ 0.07 kPa :
 
 # 6\. Crystal Size and Attrition 
 
-### 6a. Design Crystal Size 
+### 6a. Design Crystal Size (07 p.19–20)
 
 Crystal size:
 
@@ -313,7 +313,7 @@ Seed midpoint: $297.5µm\ (Fujiwara\ 2002,\ run\ 2)\ →\ {d}_{p}\ ≈\ 773\ µm
 
 **Validity:** Holds only inside MSZW. Fujiwara run 2 (controlled) gave negligible nucleation  and agglomeration ; run 1 (MSZW exceeded) gave agglomerates (pp.368-369). ${V}_{D}$ is insensitive to d anyway (envelope ${F}_{L},§4\ ){\ }$
 
-### 6b. Attrition Ranking
+### 6b. Attrition Ranking (07 p.23, 37–38)
 
 1. Pump/transfer method dominates: impeller contacts are the prime source (Mullin p.196), so use N₂ transfer (§7)  
 2. ¾" halves ΔP and pump duty (§3)  
@@ -323,19 +323,19 @@ Seed midpoint: $297.5µm\ (Fujiwara\ 2002,\ run\ 2)\ →\ {d}_{p}\ ≈\ 773\ µm
 
 # 7\. Transfer Method
 
-### 7a. Required overpressure
+### 7a. Required overpressure (07 p.39)
 
 $\Delta {P}_{Total\ }*\ Design\ Margin\ (A12)\ =\ 32.8\ *\ 1.5\ =\ 49\ kPa\ =\ 0.5\ barg\ (~7\ psig)$
 
 **Sensitivity:** 1x → 0.33 barg ⋅ 3x → 0.98 barg
 
-### 7b. Available Rating
+### 7b. Available Rating (07 p.39)
 
 Jacketed reactor of this size class, 90 psig ≈ 6.2 barg (De Dietrich 2023, CTJ series, p.3 ; representative, glass-lined). Receiving Nutsche filter is also rated, 38-85 psig (p.10)
 
 → 0.5 barg is \~8% of the rating; even at 3× margin it's 16% 
 
-### 7c. Transfer Options
+### 7c. Transfer Options (07 p.40)
 
 | Option  | Strengths | Weaknesses |
 | :---- | :---- | :---- |
@@ -343,32 +343,32 @@ Jacketed reactor of this size class, 90 psig ≈ 6.2 barg (De Dietrich 2023, CTJ
 | Low-shear pump (peristaltic, AODD, Lobe) | Gentle on crystals | Cost, wear on parts  |
 | Centrifugal pump | Easy accessibility, low cost entry | High-shear impeller; terribly oversized for 1.4 ${m}^{3}/h$ at 3.3 m |
 
-### 7d. Recommendation 
+### 7d. Recommendation (07 p.40)
 
 **Verdict:** N2 Pressure transfer as it removes the dominant attrition source (§6b) and needs only a small fraction of vessel rating.
 
 # 8\.  Additional Checks
 
-### 8a.  NPSH
+### 8a.  NPSH (07 p.41)
 
 Not applicable to N₂ pressure transfer (no pump). If pumped: NPSHa ≈ 10 m (atmospheric suction; P\_vap ≈ 1.7 kPa at 15 °C, NIST) must exceed the pump's NPSHr. 
 
-### 8b. Line Drainage and Flushing 
+### 8b. Line Drainage and Flushing (07 p.41)
 
 When flow stops, $u<{V}_{D}$ and crystals settle in under 1 s (${V}_{t}$ ≈ 3.4 cm/s, §5a), so there is a risk of plugging, product loss and encrustation (saturated mother liquor).   
 Mitigation: slope the line to drain, with no low points or dead legs; flush with filtrate (saturated, so it won't dissolve product), then N₂ blowdown. 
 
-### 8c. Vessel Heel
+### 8c. Vessel Heel (07 p.41)
 
 Once the level drops below the impeller, mixing stops and solids settle, so the last slurry out is far denser than 1.9 vol%. This is where the deposition margin is weakest (Durand ${F}_{L}$ peaks at ${C}_{v}$ 15–20%). 
 
 Mitigation: flush-bottom outlet valve, low-mounted impeller, filtrate rinse of the heel. Treated as an operating risk; not quantified. 
 
-### 8d. Filter Sequence 
+### 8d. Filter Sequence (07 p.42)
 
 Fill, then filter: the full batch is transferred with the filter outlet closed, then N₂ pressure drives filtration. The line therefore discharges to an open receiver, and cake resistance is excluded (A11). 361 L ≈ 95 gal, within the Nutsche range of 13–137 gal (De Dietrich 2023, p.10). 
 
-### 8e. ASME BPE vs Sch 40S
+### 8e. ASME BPE vs Sch 40S (07 p.42)
 
 Product-contact pharma lines use ASME BPE tube (polished interior, orbital welds, tri-clamp fittings, diaphragm valves) for cleanability. Sch 40S is used here as the sizing basis. 
 
