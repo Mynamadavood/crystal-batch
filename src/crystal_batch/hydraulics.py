@@ -1,11 +1,12 @@
 """
 Hydraulic calculations for the slurry transfer line on selected 1/2" and 3/4" pipes.
+Hand calculations: validation/07_hydraulics_hand.pdf (page refs in each docstring).
 
 """
 
 import numpy as np
 
-EPS_STEEL = 4.6e-5  # m, commercial steel absolute roughness, Sinnott (2005), Chemical Engineering Design 4th ed.
+EPS_STEEL = 4.6e-5  # m, commercial steel absolute roughness, Sinnott (2005), Chemical Engineering Design 4th ed., Table 5.2, p.203 (07 p.8)
 G = 9.81  # m/s², standard gravity
 # --- velocity(Q,D) ----------------------------------------------
 
@@ -13,6 +14,7 @@ def velocity(Q,D):
     """
     Calculates the mean flow velocity of the slurry in the pipe based on the volumetric flow rate, Q (m³/s) and the inner diameter of the pipe, D (m).
     The velocity is calculated using the formula: u = 4Q/(πD²)
+    Hand calc: 07 p.6 (1/2", 2.056 m/s), p.7 (3/4", 1.162 m/s).
 
     Parameters
     ----------
@@ -36,6 +38,7 @@ def reynolds(rho,u,D,mu):
     Calculates the Reynolds number for the slurry flow, to determine flow pattern. 
     Based on pipe diameter, D (m), slurry density, rho (kg/m³), mean flow velocity, u (m/s) and dynamic viscosity, mu (Pa.s).
     The Reynolds number is calculated using the formula: Re = ρuD/μ
+    Hand calc: 07 p.9 (1/2", 2.86e4), p.25 (3/4", 2.15e4).
 
     Parameters
     ----------
@@ -63,6 +66,7 @@ def friction_factor(Re,D,eps):
     Utilises the Colebrook-White equation for turbulent flow (Re > 4000) and the Haaland equation as a check for f.
     Colebrook-White equation: 1/sqrt(f) = -2.0*log10((eps/(3.7*D)) + (2.51/(Re*sqrt(f)))), Colebrook (1939) J. ICE 11, 133–156
     Haaland equation: 1/sqrt(f) = -1.8*log10((eps/(3.7*D))^1.11 + (6.9/Re)),  Haaland (1983) J. Fluids Eng. 105, 89–90.
+    Hand calc: 07 p.10 (1/2", f = 0.0300), p.26 (3/4", f = 0.0298).
 
     Parameters
     ----------
@@ -101,6 +105,7 @@ def pressure_drop(Q, D, L, dz, sum_K, rho, mu, eps=EPS_STEEL, g=G):
     Friction Term: ΔP_friction = f * (L/D) * (ρu²/2)
     Static Term: ΔP_static = ρgΔz
     Fittings Term: ΔP_fittings = K * (ρu²/2), where K is the sum of the loss coefficients for the fittings in the pipe.
+    Hand calc: 07 p.11–14 (1/2", 70.7 kPa), p.27–28 (3/4", 32.75 kPa); ΣK = 5.0 from Sinnott Table 5.3 (07 p.11).
 
     Parameters
     ----------
@@ -145,6 +150,7 @@ def head_loss(delta_P, rho, g=G):
     """
     Calculates the head loss in the slurry transfer line based on the total pressure drop, density of the slurry and acceleration due to gravity.
     Head loss is calculated using the formula: h = ΔP/(ρg)
+    Hand calc: 07 p.15 (1/2", 7.18 m), p.29 (3/4", 3.32 m).
 
     Parameters
     ----------
@@ -169,6 +175,7 @@ def durand_velocity(D, S_RATIO, F_L):
     """
     Calculates the Durand velocity for the slurry flow in the pipe based on the inner diameter of the pipe, D (m), the S ratio (dimensionless) and the Froude number, F_L (dimensionless).
     Durand Velocity is calculated using the formula:  V_D = F_L * sqrt(2g * D * (S_RATIO - 1))
+    Hand calc: 07 p.21–22 (F_L = 1.55: 1/2" 0.459, 3/4" 0.529 m/s), p.36 (pipe-size corrected F_L = 1.815: 0.620 m/s).
     
     Parameters
     ----------

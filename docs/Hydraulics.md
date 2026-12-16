@@ -19,8 +19,7 @@ End of batch, cooled to final T →  15 ℃
 | Seed | 0.5 | 03 p.2 |
 | Sum: | 362.536  |  |
 
-Note: Seed is included (excluded from yield therefore product \+ 0.5 kg) and a part of solids physically in the pipe   I.e in the transfer line.)  
- 
+Note: Seed is included (excluded from yield therefore product \+ 0.5 kg).
 
 ### 1b. Volumes (07 p.1–2)
 
@@ -99,7 +98,7 @@ $∴\ Q\ =\ 0.000401\ {m}^{3}/s\ ->\ 24.1\ L/min{\ }$
 ### 2b. Sizing Basis \- Estimate Diameter (07 p.5–6)
 
 Chosen velocity: $u\ =2\ m/s$  
-∴ $u=2\ m/s$, chosen as mid-range of Sinnott's range for liquids pumped (1-3 m/s). (2m/s was used as an estimate as revealed later the final ¾” runs at 1.16m/s)
+∴ $u=2\ m/s$, chosen as mid-range of Sinnott's range for liquids pumped (1-3 m/s). (2m/s was used as an estimate as revealed later the final ¾” runs at 1.1622m/s)
 
 $D\ =\ \sqrt{\frac{4Q}{\pi u}}$  
 Where:  
@@ -145,7 +144,7 @@ Where:
 $\rho \ =\ 1004.46\ kg/{m}^{3\ }\ (density\ of\ slurry){}^{\ }$  
 $u=1.1622\ m/s{\ }$
 
-$q=\ \frac{1}{2}*1004.46{*(1.16)}^{2\ }=678.367\ Pa$  
+$q=\ \frac{1}{2}*1004.46{*(1.1622)}^{2\ }=678.367\ Pa$  
 $∴\ q=\ 678.367\ Pa$  
 **Friction term \- Pressure kPa**
 
@@ -252,8 +251,8 @@ $D=\ 0.02096\ m,\ s\ =\ 1.283,\ Rsd\ =\ s-1\ =\ 0.283\ ⟶\ {V}_{D}=0.529\ m/s$
 
 ${V}_{D}=0.529\ m/s⟶0.62\ m/s$ after pipe-size correction (x1.171, Miedema §6.27).
 
-$\frac{u}{{V}_{D}}=1.16/0.62\ =\ 1.9$x.  
-∴  1.9x ,margin at u=1.16m/s, ¾” passes deposition check and thus crystals keep moving: no stationary bed forms. Low ${C}_{V}(1.9%)$ offsets further : LDV ≈ 60% of peak at very low ${C}_{v}$(Lahiri 2009, in Miedema §6.27). 
+$\frac{u}{{V}_{D}}=1.1622/0.62\ =\ 1.9$x.  
+∴  1.9x ,margin at u=1.622/s, ¾” passes deposition check and thus crystals keep moving: no stationary bed forms. Low ${C}_{V}(1.9%)$ offsets further : LDV ≈ 60% of peak at very low ${C}_{v}$(Lahiri 2009, in Miedema §6.27). 
 
 # 5\. Flow Regime
 
@@ -317,7 +316,7 @@ Seed midpoint: $297.5µm\ (Fujiwara\ 2002,\ run\ 2)\ →\ {d}_{p}\ ≈\ 773\ µm
 
 1. Pump/transfer method dominates: impeller contacts are the prime source (Mullin p.196), so use N₂ transfer (§7)  
 2. ¾" halves ΔP and pump duty (§3)  
-3. In-line impact energy 3.1× lower, (2.06/1.16)², a minor effect, since t\_line \= 10/1.16 ≈ 8.6 s vs 6 h under the agitator (\~2,500×)  
+3. In-line impact energy 3.1× lower, (2.06/1.1622)², a minor effect, since t\_line \= 10/1.1622 ≈ 8.6 s vs 6 h under the agitator (\~2,500×)  
 4. Agglomerates are the most friable (Mullin p.470); controlled cooling keeps them rare
 
 
@@ -390,9 +389,9 @@ Vessel pressure rating when evaluated with significantly differing design margin
 
 Friction from solids due to being 0.7% of the friction term, was to be considered negligible as in the grand scheme it made up for 0.2% of total pressure drop in the system would have little effect on the head calculations.
 
-Deposition however holds the tightest margin of 1.9x, with a ${V}_{D}$ of 0.62 m/s, the ¾” pipe runs at 1.16 m/s, sitting within Sinnott’s range of 1-3 m/s (p.218). It is also critical to note that the deposition is weakest during the heel (§8c), further making this margin tight. 
+Deposition however holds the tightest margin of 1.9x, with a ${V}_{D}$ of 0.62 m/s, the ¾” pipe runs at 1.1622 m/s, sitting within Sinnott’s range of 1-3 m/s (p.218). It is also critical to note that the deposition is weakest during the heel (§8c), further making this margin tight. 
 
-Regarding transfer-time limit, crystal deposition starts if transfer time takes longer than 28 minutes (900 seconds x 1.16/0.62). The 15 minute transfer time determined gives this limit about 2x headroom to prevent this.
+Regarding transfer-time limit, crystal deposition starts if transfer time takes longer than 28 minutes (900 seconds x 1.1622/0.62). The 15 minute transfer time determined gives this limit about 2x headroom to prevent this.
 
 ### 9c. Limitations
 

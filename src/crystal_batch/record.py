@@ -1,5 +1,5 @@
 """
-Generates a HTML record of the batch crystalisation process by calling functions from the balance module, and other relevant modules. The HTML record includes charge, product, mother liquor, and recovery numbers.
+Generates a HTML record of the batch crystallisation process by calling functions from the balance module, and other relevant modules. The HTML record includes charge, product, mother liquor, and recovery numbers.
 Uses python -m crystal_batch.record --profile cubic --out examples/batch_record_cubic.html.
 Verification from hand calculations in validation/03_mass_balance_hand.pdf p.1-2, at 50->15 °C.
 """

@@ -11,7 +11,7 @@ Durand velocity; F_L√(2gD(s−1)), m/s
 import pytest
 from crystal_batch import hydraulics
 
-REL = 1e-2 # agreed tolerance, 1 % relative error 
+REL = 1e-3 # agreed tolerance, 0.1% relative error 
 Q = 4.01e-4 # Volumetric flow rate, m³/s
 RHO = 1004.46 # Density of slurry kg/m³, docs/Hydraulics.md §1d (M_T/V_T)
 MU = 1.1376e-3 # dynamic viscosity, Pa.s , NIST Chemistry WebBook, water at 15 °C
@@ -95,7 +95,7 @@ def test_pressure_drop():
     _check(DP_34["friction"], 9.65e3) # friction ΔP term, Pa.
     _check(DP_12["static"], 19.71e3) #  static ΔP term, Pa.
     _check(DP_34["static"], 19.71e3) # static ΔP term, Pa.
-    _check(DP_12["fittings"], 10.6e3) #  fittings ΔP term, Pa.
+    _check(DP_12["fittings"], 10.615e3) #  fittings ΔP term, Pa.
     _check(DP_34["fittings"], 3.39e3) #  fittings ΔP term, Pa.
 
 @pytest.mark.filterwarnings("error")
@@ -127,7 +127,7 @@ def test_head_loss_out_of_bounds():
 def test_durand_velocity():
     _check(hydraulics.durand_velocity(D_HALF, S_RATIO, F_L=1.55), 0.459)
     _check(hydraulics.durand_velocity(D_3Q4, S_RATIO, F_L=1.55), 0.529)
-    _check(hydraulics.durand_velocity(D_3Q4, S_RATIO, F_L), 0.620)
+    _check(hydraulics.durand_velocity(D_3Q4, S_RATIO, F_L), 0.6195)
 
 @pytest.mark.filterwarnings("error")
 def test_durand_velocity_out_of_bounds():
