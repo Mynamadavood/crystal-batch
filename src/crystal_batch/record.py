@@ -40,6 +40,22 @@ PAGE =  """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <title>Batch Record</title>
+<style>
+body {{ font-family: "Segoe UI", Arial, Helvetica, sans-serif; max-width: 180mm; margin: 0 auto; padding: 12mm; }}
+table {{ border-collapse: collapse; width: 100%; margin: 8px 0; }}
+th, td {{ border: 1px solid #999; padding: 4px 8px; text-align: left; }}
+th {{ background: #eee;}}
+.pass {{color: #1a7f37; background: #e6f4ea; font-weight: bold; }}
+.fail {{ color: #b42318; background: #fdecea; font-weight: bold; }}
+.signoff td {{ height: 12mm; width: 30%; }}
+@page {{ size: A4; margin: 15mm; }}
+@media print {{
+  body {{ max-width: none; padding: 0;}}
+  tr {{ break-inside: avoid; }}
+  .pass, .fail {{ -webkit-print-color-adjust: exact; print-color-adjust:exact; }}
+  .signoff {{ break-inside: avoid; }}
+}}
+</style>
 </head>
 <body>
 {body}
@@ -172,7 +188,7 @@ def _setpoints(profile, t, q_dot):
 
     for t_i, T_i, q_i, cap_i in zip(t_s,T_s,q_s,cap_s):
         status = "PASS" if q_i <= cap_i else "FAIL"
-        rows.append(f"<tr><td>{t_i/3600:.1f}</td><td>{T_i - 273.15:.1f}</td><td>{q_i:.0f}</td><td>{cap_i:.0f}</td><td>{status}</td><td></td></tr>")
+        rows.append(f"<tr><td>{t_i/3600:.1f}</td><td>{T_i - 273.15:.1f}</td><td>{q_i:.0f}</td><td>{cap_i:.0f}</td><td class='{status.lower()}'>{status}</td><td></td></tr>")
     table_rows = "".join(rows)
 
     note = "<p>Final 18 min exceed jacket capacity at U = 300 W/m²K; constrained cubic recommended (+8.5 minute penalty); see validation 08 p.15-18.</p>" if profile == "cubic" else ""
@@ -231,6 +247,77 @@ def _duties(t, q_dot):
     </section>
     """
 
+#--- _assumptions() ------------------------------------------------------
+def _assumptions():
+    """
+    Assumption section of the HTML: List of key assumptions behind the record's numbers
+    """
+    return f"""
+    <section>
+    <h2>Assumptions</h2>
+    <h3>Yield</h3>
+    <ul>
+    <li>Equilibrium crystallisation, no growth lag: yield is set by the solubility difference alone (08 p.1, J3).</li>
+    <li>Solubility from Fujiwara (2002), fitted 20–50 °C, extrapolated to {T_FINAL- 273.15:.0f} °C. Checked against Granberg at −1.7% (BatchBasis.md §Cooling Window; 03 p.1).</li>
+    <li>Seed {M_SEED} kg excluded from yield: it's added, not produced (03 p.2).</li>
+    </ul>
+    <h3>Jacket Duty and Setpoints</h3>
+    <ul>
+    <li>U = {U_ASSUMED:.0f} W/m²K assumed, not measured. The typical range is 200–500 (Sinnott Table 12.1, p.654), and the setpoint PASS/FAIL results depend on it.</li>
+    <li>Coolant held at {profiles.T_COOLANT - 273.15:.0f} °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so a FAIL here is a real fail.</li>
+    <li>Heat losses to the room and stirrer work are neglected (04 p.1), and the duty comes from the energy balance only.</li>
+    </ul>
+    <h3>Transfer</h3>
+    <ul>
+    <li>Slurry properties use water at 15 °C (NIST) for ρ_liquid and μ. Dissolved PA (about 1 wt%) is neglected (Hydraulics.md A2; 07 p.2, p.9).</li>
+    <li>Line layout assumed (L = {L_LINE:.0f} m, Δz = {DZ_LINE:+.0f} m, ΣK = {SUM_K:.0f}), with commercial-steel roughness (conservative). Single-phase ΔP is used because solids add only about 0.7% (07 p.8, p.11-12, Hydraulics.md A1, A3, A9).</li>
+    </ul>
+    </section>
+    """
+
+# --- _sources() ------------------------------------------------------
+def _sources():
+    """
+    Sources section of the HTML: Collection of the sources and hand-calculations relied on and used to effectively create the record.
+    """
+    return f"""
+    <section>
+    <h2>Sources</h2>
+    <h3>Design Basis</h3>
+    <ul>
+    <li><a href='../docs/BatchBasis.md'>BatchBasis.md</a>: 50 → 15 °C cooling window (Fujiwara, checked vs Granberg), 500 L vessel sizing, seeding, assumptions and non-goals.</li>
+    <li><a href='../docs/EnergyBalance.md'>EnergyBalance.md</a>: Jacket duty (55.13 MJ), sensible heat, heat of crystallisation, Hess/Kirchhoff path check, system boundary.</li>
+    <li><a href='../docs/Hydraulics.md'>Hydraulics.md</a>: Basis, pipe selection (¾" Sch 40S), ΔP and flow regime, Durand deposition,cCrystal size/attrition and N₂ transfer  .</li>
+    </ul>
+    <h3>Hand Calculations (Validation)</h3>
+    <ul>
+    <li><a href='../validation/03_mass_balance_hand.pdf'>03_mass_balance_hand.pdf</a>: Charge (350 kg, 0.5 kg seed), dissolved PA product, mother liquor, recovery for 50 → 15 °C (p.1-2). Seed excluded from yield (p.2).</li>
+    <li><a href='../validation/04_energy_balance_hand.pdf'>04_energy_balance_hand.pdf</a>: PA mass in the batch (p.2), shell mass and wetted jacket area at H/D = 1.2 (p.6).</li>
+    <li><a href='../validation/05_checks_hand.pdf'>05_checks_hand.pdf</a>: Solubility valid-range check below 20 °C and the mother-liquor numbers (p.1: 7.6103 / 12.036).</li>
+    <li><a href='../validation/06_energy_balance_writeup.pdf'>06_energy_balance_writeup.pdf</a>: Typed write-up of the energy balance. Total Jacket duty 55.13 MJ (p.8).</li>
+    <li><a href='../validation/07_hydraulics_hand.pdf'>07_hydraulics_hand.pdf</a>: Volumes and slurry density (1004.46 kg/m³). ½" vs ¾" friction factor, ΔP (70.7 vs 32.75 kPa) and head. Durand deposition (p.36). N₂ margin (p.39).</li>
+    <li><a href='../validation/08_jacket_capacity_hand.pdf'>08_jacket_capacity_hand.pdf</a>: Jacket capacity UA·(T − T_cool) vs. duty for each profile; assumptions J1–J3, U basis (p.11), constrained cubic fix 5e (pp.15–18, +8.5 min).</li>
+    </ul>
+    </section>
+
+    """
+
+# --- _signoff() ------------------------------------------------------
+def _signoff():
+    """
+    Sign-off table: Prepared / Checked / Approved × Name / Signature / Date, left blank for wet signatures
+    """
+    return f"""
+    <section>
+    <h2>Sign-off</h2>
+    <table class='signoff'>
+    <tr><th></th><th>Name</th><th>Signature</th><th>Date</th></tr>
+    <tr><th>Prepared</th><td></td><td></td><td></td></tr>
+    <tr><th>Checked</th><td></td><td></td><td></td></tr>
+    <tr><th>Approved</th><td></td><td></td><td></td></tr>
+    </table>
+    </section>
+    """
 
 # --- generate(profile) ------------------------------------------------------
 def generate(profile):
@@ -252,7 +339,7 @@ def generate(profile):
     t, q_dot = _duty_curve(profile)
 
     # Generate HTML content
-    sections = [_header(profile), _charge(), _yield(), _equipment(), _setpoints(profile, t, q_dot), _duties(t, q_dot), _transfer(),
+    sections = [_header(profile), _charge(), _yield(), _equipment(), _setpoints(profile, t, q_dot), _duties(t, q_dot), _transfer(), _assumptions(), _sources(), _signoff(),
                 _footer()]
     return PAGE.format(body="\n".join(sections))
 
