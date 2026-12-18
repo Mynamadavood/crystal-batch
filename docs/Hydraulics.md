@@ -252,7 +252,7 @@ $D=\ 0.02096\ m,\ s\ =\ 1.283,\ Rsd\ =\ s-1\ =\ 0.283\ ⟶\ {V}_{D}=0.529\ m/s$
 ${V}_{D}=0.529\ m/s⟶0.62\ m/s$ after pipe-size correction (x1.171, Miedema §6.27).
 
 $\frac{u}{{V}_{D}}=1.1622/0.62\ =\ 1.9$x.  
-∴  1.9x ,margin at u=1.622/s, ¾” passes deposition check and thus crystals keep moving: no stationary bed forms. Low ${C}_{V}(1.9%)$ offsets further : LDV ≈ 60% of peak at very low ${C}_{v}$(Lahiri 2009, in Miedema §6.27). 
+∴  1.9x ,margin at u=1.162/s, ¾” passes deposition check and thus crystals keep moving: no stationary bed forms. Low ${C}_{V}(1.9%)$ offsets further : LDV ≈ 60% of peak at very low ${C}_{v}$(Lahiri 2009, in Miedema §6.27). 
 
 # 5\. Flow Regime
 

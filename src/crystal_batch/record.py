@@ -221,8 +221,8 @@ def _transfer():
     return f"""
     <section>
     <h2>Transfer</h2>
-    <p>Total pressure drop: {dp_total/1e3:.1f} kPa</p>
-    <p> N₂ overpressure (1.5 × ΔP): {p_n2:.2f} barg</p>
+    <p>Total pressure drop: {dp_total/1e3:.2f} kPa</p>
+    <p>N₂ overpressure (1.5 × ΔP): {p_n2:.2f} barg</p>
     <p>Pipe velocity: {u:.3f} m/s</p>
     <p>Durand velocity: {v_d:.3f} m/s</p>
     <p>Deposition margin: {margin:.2f}×</p>
@@ -259,12 +259,12 @@ def _assumptions():
     <ul>
     <li>Equilibrium crystallisation, no growth lag: yield is set by the solubility difference alone (08 p.1, J3).</li>
     <li>Solubility from Fujiwara (2002), fitted 20–50 °C, extrapolated to {T_FINAL- 273.15:.0f} °C. Checked against Granberg at −1.7% (BatchBasis.md §Cooling Window; 03 p.1).</li>
-    <li>Seed {M_SEED} kg excluded from yield: it's added, not produced (03 p.2).</li>
+    <li>Seed {M_SEED} kg excluded from yield; added, not produced (03 p.2).</li>
     </ul>
     <h3>Jacket Duty and Setpoints</h3>
     <ul>
     <li>U = {U_ASSUMED:.0f} W/m²K assumed, not measured. The typical range is 200–500 (Sinnott Table 12.1, p.654), and the setpoint PASS/FAIL results depend on it.</li>
-    <li>Coolant held at {profiles.T_COOLANT - 273.15:.0f} °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so a FAIL here is a real fail.</li>
+    <li>Coolant held at {profiles.T_COOLANT - 273.15:.0f} °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so FAIL results are conservative.</li>
     <li>Heat losses to the room and stirrer work are neglected (04 p.1), and the duty comes from the energy balance only.</li>
     </ul>
     <h3>Transfer</h3>
@@ -287,13 +287,13 @@ def _sources():
     <ul>
     <li><a href='../docs/BatchBasis.md'>BatchBasis.md</a>: 50 → 15 °C cooling window (Fujiwara, checked vs Granberg), 500 L vessel sizing, seeding, assumptions and non-goals.</li>
     <li><a href='../docs/EnergyBalance.md'>EnergyBalance.md</a>: Jacket duty (55.13 MJ), sensible heat, heat of crystallisation, Hess/Kirchhoff path check, system boundary.</li>
-    <li><a href='../docs/Hydraulics.md'>Hydraulics.md</a>: Basis, pipe selection (¾" Sch 40S), ΔP and flow regime, Durand deposition,cCrystal size/attrition and N₂ transfer  .</li>
+    <li><a href='../docs/Hydraulics.md'>Hydraulics.md</a>: Basis, pipe selection (¾" Sch 40S), ΔP and flow regime, Durand deposition, crystal size/attrition and N₂ transfer.</li>
     </ul>
     <h3>Hand Calculations (Validation)</h3>
     <ul>
     <li><a href='../validation/03_mass_balance_hand.pdf'>03_mass_balance_hand.pdf</a>: Charge (350 kg, 0.5 kg seed), dissolved PA product, mother liquor, recovery for 50 → 15 °C (p.1-2). Seed excluded from yield (p.2).</li>
     <li><a href='../validation/04_energy_balance_hand.pdf'>04_energy_balance_hand.pdf</a>: PA mass in the batch (p.2), shell mass and wetted jacket area at H/D = 1.2 (p.6).</li>
-    <li><a href='../validation/05_checks_hand.pdf'>05_checks_hand.pdf</a>: Solubility valid-range check below 20 °C and the mother-liquor numbers (p.1: 7.6103 / 12.036).</li>
+    <li><a href='../validation/05_checks_hand.pdf'>05_checks_hand.pdf</a>: Solubility valid-range check below 20 °C; 20 °C check: product 7.6103 kg from 12.036 kg charge (p.1).</li>
     <li><a href='../validation/06_energy_balance_writeup.pdf'>06_energy_balance_writeup.pdf</a>: Typed write-up of the energy balance. Total Jacket duty 55.13 MJ (p.8).</li>
     <li><a href='../validation/07_hydraulics_hand.pdf'>07_hydraulics_hand.pdf</a>: Volumes and slurry density (1004.46 kg/m³). ½" vs ¾" friction factor, ΔP (70.7 vs 32.75 kPa) and head. Durand deposition (p.36). N₂ margin (p.39).</li>
     <li><a href='../validation/08_jacket_capacity_hand.pdf'>08_jacket_capacity_hand.pdf</a>: Jacket capacity UA·(T − T_cool) vs. duty for each profile; assumptions J1–J3, U basis (p.11), constrained cubic fix 5e (pp.15–18, +8.5 min).</li>
