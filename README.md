@@ -78,6 +78,13 @@ What it contains:
 
 It is an illustrative Master Batch Record layout. It is **not** a controlled GMP record and makes no GMP claim.
 
+## How this was built
+
+Engineering components (design basis, hand calcs and the Python modules/tests) were created/drafted by me. Anthropic's Claude was used as a reviewer throughout this project; checking working and arithmetic, as well as admin such as tidying documentation, pdf stitching and committing. 
+
+Each number traces to a handwritten calculation or cited source.
+
+
 ## Data sources
 
 - **Fujiwara et al. (2002)**, *Crystal Growth & Design*: primary solubility correlation
