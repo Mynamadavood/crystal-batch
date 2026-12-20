@@ -50,6 +50,8 @@ th {{ background: #eee;}}
 .signoff td {{ height: 12mm; width: 30%; }}
 @page {{ size: A4; margin: 15mm; }}
 @media print {{
+  h2 {{ break-after: avoid;}}
+  table {{break-inside: avoid; }}
   body {{ max-width: none; padding: 0;}}
   tr {{ break-inside: avoid; }}
   .pass, .fail {{ -webkit-print-color-adjust: exact; print-color-adjust:exact; }}
