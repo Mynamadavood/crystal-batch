@@ -266,7 +266,7 @@ def _assumptions():
     <h3>Jacket Duty and Setpoints</h3>
     <ul>
     <li>U = {U_ASSUMED:.0f} W/m²K assumed, not measured. The typical range is 200–500 (Sinnott Table 12.1, p.654), and the setpoint PASS/FAIL results depend on it.</li>
-    <li>Coolant held at {profiles.T_COOLANT - 273.15:.0f} °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so FAIL results are conservative.</li>
+    <li>Coolant held at {profiles.T_COOLANT - 273.15:.0f} °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so PASS results may be optimistic; a FAIL is real.</li>
     <li>Heat losses to the room and stirrer work are neglected (04 p.1), and the duty comes from the energy balance only.</li>
     </ul>
     <h3>Transfer</h3>

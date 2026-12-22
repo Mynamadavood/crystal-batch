@@ -13,6 +13,8 @@ th { background: #eee;}
 .signoff td { height: 12mm; width: 30%; }
 @page { size: A4; margin: 15mm; }
 @media print {
+  h2 { break-after: avoid;}
+  table {break-inside: avoid; }
   body { max-width: none; padding: 0;}
   tr { break-inside: avoid; }
   .pass, .fail { -webkit-print-color-adjust: exact; print-color-adjust:exact; }
@@ -26,7 +28,7 @@ th { background: #eee;}
     <h1>Batch Record</h1>
     <p>Document Number: BR-PA-001</p>
     <p>Version: 0.1</p>
-    <p>Date: 2026-12-18 17:21:47</p>
+    <p>Date: 2026-12-22 14:05:45</p>
     <p>Batch ID: PA-2026-001</p>
     <p>Product Form: Paracetamol (Form I)</p>
     <p>Profile: linear</p>
@@ -98,7 +100,7 @@ th { background: #eee;}
     <h3>Jacket Duty and Setpoints</h3>
     <ul>
     <li>U = 300 W/m²K assumed, not measured. The typical range is 200–500 (Sinnott Table 12.1, p.654), and the setpoint PASS/FAIL results depend on it.</li>
-    <li>Coolant held at 10 °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so FAIL results are conservative.</li>
+    <li>Coolant held at 10 °C, with full wetted-area coverage (08 p.1, J1, J2). Both are optimistic, so PASS results may be optimistic; a FAIL is real.</li>
     <li>Heat losses to the room and stirrer work are neglected (04 p.1), and the duty comes from the energy balance only.</li>
     </ul>
     <h3>Transfer</h3>
