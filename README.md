@@ -84,6 +84,8 @@ Engineering components (design basis, hand calcs and the Python modules/tests) w
 
 Each number traces to a handwritten calculation or cited source.
 
+The design basis, hand calculations and Python modules are my own work; the hand calculations came first and the code was written to match them. I used Anthropic's Claude to review my working, tidy code and docstrings, draft parts of the documentation, and handle repo admin. It also suggested the constrained cubic, which I then worked through by hand (validation/08, pp. 15–18). Commits it helped with list it as a co-author.
+
 
 ## Data sources
 
